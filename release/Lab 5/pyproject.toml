@@ -1,0 +1,23 @@
+[project]
+name = "lab5-matrix-factorization"
+version = "0.1.0"
+description = "Complex Networks Lab 5: MovieLens matrix factorization"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipython",
+    "matplotlib",
+    "networkx>=3.0",
+    "numpy",
+    "packaging",
+    "pandas",
+    "requests",
+    "torch>=2.0",
+    "torch-geometric",
+    "tqdm",
+    "tensorboard",
+    "jupyterlab",
+    "ipywidgets"
+]
+
+[tool.uv]
+package = false
